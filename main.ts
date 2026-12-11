@@ -36,3 +36,34 @@ if (!sourceBytes.equals(targetBytes)) {
   console.error('POSTS.json copy does not match the source; refusing to finish.');
   process.exit(1);
 }
+
+// Sanity-check the list itself: 1 to 4 post addresses, each an
+// x.com/<handle>/status/<id> URL, all from the same account. A malformed
+// list fails here rather than at the house's entry check.
+const POST_URL = /^https:\/\/x\.com\/([A-Za-z0-9_]+)\/status\/\d+$/;
+let posts: unknown;
+try {
+  posts = (JSON.parse(sourceBytes.toString('utf8')) as { posts?: unknown }).posts;
+} catch {
+  console.error('POSTS.json is not valid JSON.');
+  process.exit(1);
+}
+if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4) {
+  console.error('POSTS.json must name between 1 and 4 posts.');
+  process.exit(1);
+}
+const handles = new Set<string>();
+for (const post of posts) {
+  const match = typeof post === 'string' ? POST_URL.exec(post) : null;
+  if (!match) {
+    console.error(`POSTS.json entry is not an X post address: ${String(post)}`);
+    process.exit(1);
+  }
+  handles.add(match[1].toLowerCase());
+}
+if (handles.size !== 1) {
+  console.error('POSTS.json posts must all come from one X account.');
+  process.exit(1);
+}
+
+console.log(`POSTS.json handed in: ${posts.length} post(s) from @${[...handles][0]}.`);
