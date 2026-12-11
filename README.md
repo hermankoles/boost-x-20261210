@@ -1,7 +1,12 @@
 # Boost X — 2026-12-10 round
 
+[![make.fun · boost-x-daily-20261210-2000](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261210-2000/hermankoles/boost-x-20261210/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261210-2000/hermankoles/boost-x-20261210/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261210-2000)
+
 Entry for make.fun's "Boost make.fun's newest posts on X" bounty
-($100, closes Sat 12 Dec 2026 03:00 WIB).
+($100, closes Sat 12 Dec 2026 03:00 WIB):
+https://make.fun/bounty/boost-x-daily-20261210-2000
 
 Four posts of my own on X, all from the public account @noverina_dwi,
 each a direct reply to a different one of make.fun's newest posts on
